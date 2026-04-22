@@ -1,0 +1,18 @@
+{
+    "DebugMode": false,
+    "NumTileX": 9,
+    "NumTileY": 9,
+    "TileSize": 16,
+    "NumCharacterAnimImages": 4,
+    "NumFramePerCharacterAnimImage": 5,
+    "NumTileForDebug": 6,
+    "CameraMode": 0,
+    "FloorKind": 2,
+    "FloorFile": "../floor-files/exemple",
+    "RandomTerrain": false,
+    "RandomTerrainWidth": 16,
+    "RandomTerrainHeight": 16,
+    "LockCameraToBounds": true,
+    "EnablePortals": true,
+    "SphericalTerrain": true
+}

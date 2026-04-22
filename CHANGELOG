@@ -1,0 +1,726 @@
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> git push origin 022043b8b3624063149c875a3eda5671edf2f49f --force  
+fatal: 022043b8b3624063149c875a3eda5671edf2f49f cannot be resolved to branch
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> git add .
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> git commit -m "Réinitialisation en raison de problèmes d'organisation et de compatibilité." 
+On branch main
+Your branch is behind 'origin/main' by 25 commits, and can be fast-forwarded.
+  (use "git pull" to update your local branch)
+
+nothing to commit, working tree clean
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> git push 
+To https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> git push --force
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: GitLab: You are not allowed to force push code to a protected branch on this project.
+To https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git
+ ! [remote rejected] main -> main (pre-receive hook declined)
+error: failed to push some refs to 'https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git'
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> git reset --hard 022043b8b3624063149c875a3eda5671edf2f49f
+HEAD is now at 022043b dossier_base
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> git push
+To https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> git pull
+Updating 022043b..6826c47
+Fast-forward
+ assets/animated_tile.go          |  36 ++++++++
+ assets/assets.go                 |  97 +++++++++++++++++----
+ cmd/config.json                  |  14 +++-
+ cmd/go.mod                       |   3 +
+ cmd/main.go                      | 176 +++++++++++++++++++++++++++++++++++++++
+ command.txt                      |   9 ++
+ configuration/configuration.go   |  23 +++++
+ floor/floor.go                   |  62 +++++++++++++-
+ floor/floor_test.go              | 110 ++++++++++++++++++++++++
+ floor/init.go                    |  23 ++++-
+ floor/map.go                     |  52 ++++++++++++
+ floor/testdata/invalid_floor.txt |   4 +
+ floor/testdata/valid_floor.txt   |   4 +
+ floor/update.go                  |  13 ++-
+ game/game.go                     |  25 ++++++
+ game/player.go                   |  28 +++++++
+ projet.pdf                       | Bin 0 -> 425761 bytes
+ quadtree/get.go                  |  55 +++++++++++-
+ quadtree/get_test.go             |   4 +-
+ quadtree/make.go                 | 136 +++++++++++++++++++++++++++++-
+ quadtree/terrain.go              |  44 ++++++++++
+ 21 files changed, 889 insertions(+), 29 deletions(-)
+ create mode 100644 assets/animated_tile.go
+ create mode 100644 cmd/go.mod
+ create mode 100644 command.txt
+ create mode 100644 floor/floor_test.go
+ create mode 100644 floor/map.go
+ create mode 100644 floor/testdata/invalid_floor.txt
+ create mode 100644 floor/testdata/valid_floor.txt
+ create mode 100644 game/player.go
+ create mode 100644 projet.pdf
+ create mode 100644 quadtree/terrain.go
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> git reset --hard 022043b8b3624063149c875a3eda5671edf2f49f
+HEAD is now at 022043b dossier_base
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> ls  
+
+
+    Répertoire : C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10 
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        17/01/2025     15:18                assets
+d-----        17/01/2025     14:43                camera
+d-----        17/01/2025     14:43                character
+d-----        17/01/2025     15:18                cmd
+d-----        17/01/2025     15:18                configuration
+d-----        17/01/2025     15:18                floor
+d-----        17/01/2025     14:43                floor-files
+d-----        17/01/2025     15:18                game
+d-----        17/01/2025     15:18                quadtree
+-a----        17/01/2025     14:43              7 .gitignore
+-a----        17/01/2025     14:43            554 go.mod
+-a----        17/01/2025     14:43           5565 go.sum
+-a----        17/01/2025     14:43          35758 LICENSE
+-a----        17/01/2025     14:43           6283 README.md
+
+
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10> cd .\cmd\
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> go build
+# gitlab.univ-nantes.fr/jezequel-l/quadtree/quadtree
+..\quadtree\quadtree.go:122:3: syntax error: unexpected EOF, expected }
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> go build
+# gitlab.univ-nantes.fr/jezequel-l/quadtree/quadtree
+..\quadtree\quadtree.go:24:21: method Quadtree.GetContent already declared at ..\quadtree\get.go:6:19
+..\quadtree\quadtree.go:123:1: missing return
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> go build 
+# gitlab.univ-nantes.fr/jezequel-l/quadtree/quadtree
+..\quadtree\quadtree.go:24:21: method Quadtree.GetContent already declared at ..\quadtree\get.go:6:19
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> go build 
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> go build 
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> go build 
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git add .
+                                                                                                                 PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd>> it commit -m "correction fonctions début projet"
+It : Impossible de trouver un paramètre correspondant au nom « m ».
+Au caractère Ligne:1 : 11
++ it commit -m "correction fonctions début projet"
++           ~~
+    + CategoryInfo          : InvalidArgument : (:) [It], ParameterBindingException
+    + FullyQualifiedErrorId : NamedParameterNotFound,It
+
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git commit -m "correction fonctions début projet"
+[main 3ec9ad1] correction fonctions début projet
+ 2 files changed, 1 insertion(+), 1 deletion(-)
+ create mode 100644 cmd/cmd.exe
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git push
+To https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git add .
+
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git commit -m "Correction fonctions partie 5 (Reprise début du projet)"
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 2 and 25 different commits each, respectively.
+
+nothing to commit, working tree clean
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git push --force
+Enumerating objects: 26, done.
+Counting objects: 100% (26/26), done.
+Delta compression using up to 6 threads
+Compressing objects: 100% (15/15), done.
+Writing objects: 100% (15/15), 5.64 MiB | 3.23 MiB/s, done.
+Total 15 (delta 8), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: GitLab: You are not allowed to force push code to a protected branch on this project.
+To https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git
+ ! [remote rejected] main -> main (pre-receive hook declined)
+error: failed to push some refs to 'https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git'
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git checkout -b feature/modifications
+Switched to a new branch 'feature/modifications'
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git add .
+
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git commit -m "Correction fonctions partie 5 (Reprise début du projet)" 
+On branch feature/modifications                                 
+nothing to commit, working tree clean                                                          
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git push origin feature/modifications
+Enumerating objects: 26, done.
+Counting objects: 100% (26/26), done.
+Delta compression using up to 6 threads
+Compressing objects: 100% (15/15), done.
+Writing objects: 100% (15/15), 5.64 MiB | 2.56 MiB/s, done.
+Total 15 (delta 8), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: 
+remote: To create a merge request for feature/modifications, visit:
+remote:   https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10/-/merge_requests/new?merge_request%5Bsource_branch%5D=feature%2Fmodifications
+remote:
+To https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git
+ * [new branch]      feature/modifications -> feature/modifications
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git push --force
+fatal: The current branch feature/modifications has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin feature/modifications
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git push --set-upstream origin feature/modifications
+branch 'feature/modifications' set up to track 'origin/feature/modifications'.
+Everything up-to-date
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git push origin main --force
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git
+ + 6826c47...c362764 main -> main (forced update)
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git reflog
+c362764 (HEAD -> feature/modifications, origin/main, origin/feature/modifications, origin/HEAD, main) HEAD@{0}: checkout: moving from main to feature/modifications
+c362764 (HEAD -> feature/modifications, origin/main, origin/feature/modifications, origin/HEAD, main) HEAD@{1}: co
+mmit: Correction fonctions partie 5 (Reprise début du projet)
+3ec9ad1 HEAD@{2}: commit: correction fonctions début projet
+022043b HEAD@{3}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+6826c47 HEAD@{4}: pull: Fast-forward
+022043b HEAD@{5}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+022043b HEAD@{6}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+022043b HEAD@{7}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+022043b HEAD@{8}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+022043b HEAD@{9}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+022043b HEAD@{10}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+6826c47 HEAD@{11}: clone: from https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git checkout -b old-branch 022043b8b3624063149c875a3eda5671edf2f49f
+Switched to a new branch 'old-branch'
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git diff ancienne-branche main 
+fatal: ambiguous argument 'ancienne-branche': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git checkout main 
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git cherry-pick 022043b8b3624063149c875a3eda5671edf2f49f
+Auto-merging cmd/config.json
+CONFLICT (add/add): Merge conflict in cmd/config.json
+Auto-merging floor/init.go
+CONFLICT (add/add): Merge conflict in floor/init.go
+Auto-merging floor/update.go
+CONFLICT (add/add): Merge conflict in floor/update.go
+Auto-merging quadtree/get.go
+CONFLICT (add/add): Merge conflict in quadtree/get.go
+Auto-merging quadtree/get_test.go
+CONFLICT (add/add): Merge conflict in quadtree/get_test.go
+Auto-merging quadtree/make.go
+CONFLICT (add/add): Merge conflict in quadtree/make.go
+Auto-merging quadtree/quadtree.go
+CONFLICT (add/add): Merge conflict in quadtree/quadtree.go
+error: could not apply 022043b... dossier_base
+hint: After resolving the conflicts, mark them with
+hint: "git add/rm <pathspec>", then run
+hint: "git cherry-pick --continue".
+hint: You can instead skip this commit with "git cherry-pick --skip".
+hint: To abort and get back to the state before "git cherry-pick",
+hint: run "git cherry-pick --abort".
+hint: Disable this message with "git config advice.mergeConflict false"
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git merge ancienne-branche
+error: Merging is not possible because you have unmerged files.
+hint: Fix them up in the work tree, and then use 'git add/rm <file>'
+hint: as appropriate to mark resolution and make a commit.
+fatal: Exiting because of an unresolved conflict.
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git reflog
+c362764 (HEAD -> main, origin/main, origin/feature/modifications, origin/HEAD, feature/modifications) HEAD@{0}: checkout: moving from old-branch to main
+022043b (old-branch) HEAD@{1}: checkout: moving from feature/modifications to old-branch
+c362764 (HEAD -> main, origin/main, origin/feature/modifications, origin/HEAD, feature/modifications) HEAD@{2}: checkout: moving from main to feature/modifications
+c362764 (HEAD -> main, origin/main, origin/feature/modifications, origin/HEAD, feature/modifications) HEAD@{3}: co
+mmit: Correction fonctions partie 5 (Reprise début du projet)
+3ec9ad1 HEAD@{4}: commit: correction fonctions début projet
+022043b (old-branch) HEAD@{5}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+6826c47 HEAD@{6}: pull: Fast-forward
+022043b (old-branch) HEAD@{7}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+022043b (old-branch) HEAD@{8}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+022043b (old-branch) HEAD@{9}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+022043b (old-branch) HEAD@{10}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+022043b (old-branch) HEAD@{11}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+022043b (old-branch) HEAD@{12}: reset: moving to 022043b8b3624063149c875a3eda5671edf2f49f
+6826c47 HEAD@{13}: clone: from https://gitlab.univ-nantes.fr/iut_1/s1.01/eq_03_10.git
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git log --all --graph --oneline
+>>
+* c362764 (HEAD -> main, origin/main, origin/feature/modifications, origin/HEAD, feature/modifications) Correction fonctions partie 5 (Reprise début du projet)
+* 3ec9ad1 correction fonctions début projet
+| * b9f586f (tag: Rendu_Partie_5_Projet) Livio Fini Fonction Make
+| * 4febf64 LIVIO TEST
+| * 2f47dc5 Livio a fait la fonction Get
+| * 7ee8b4e Livio MAJ func make
+| * 7027921 Livio a créé des tests automatisés
+| * ddcad22 Livio a fait la fonction MakeFromArray
+| * 5ba74ee Timothée a créé des tests
+| * 0730400 Livio Test 2
+| * b2b254e Livio a fait fonction update fichier
+| * ccd4ded Livio Raynard Test 1
+| * e445d87 Fini func readFloorFromFile
+| * 35a2321 PDF du Projet
+| * e3e4643 update fct lecture fichier
+| * 2997b78 Update file init.go
+| * 85f63de update fct readFloorFromFile
+| * 25f0413 description_commandes
+|/
+* 022043b (old-branch) dossier_base
+* 1bd65b3 Initial commit
+* cfb9157 Update file README.md
+* 425bf0b Update file README.md
+* 04ced60 Initial commit
+* bd0a27c Supprimer LICENSE
+* c3e30f8 Supprimer README.md
+* 6c6696a Supprimer go.mod
+* 990bb31 un seul module
+* af66cda Update licencse
+* 429df86 Initial commit
+* e5c4d3b Supprimer go.sum
+* f4de34b Supprimer go.mod
+* 0c3c829 Supprimer README.md
+* 84ea31e Supprimer LICENSE
+* 2b9dcf6 Supprimer .gitignore
+* d6430ef Téléverser un nouveau fichier
+* a574e43 Téléverser un nouveau fichier
+* b0dc1c2 Téléverser un nouveau fichier
+* 0406dd1 Téléverser un nouveau fichier
+* ef4ef57 Téléverser un nouveau fichier
+* 3d7738c Update 45 files
+* 8005579 floor
+* 5a0e056 Téléverser un nouveau fichier
+* 1bb19c5 Téléverser un nouveau fichier
+* c53fc0e Téléverser un nouveau fichier
+* b878360 Téléverser un nouveau fichier
+* c915545 Update file .gitignore
+* 11d54a1 Update 31 files
+* 93d70f8 Update 6 files
+* b2d739a Supprimer .gitignore
+* 31a64e2 Supprimer LICENSE
+* c395876 Supprimer README.md
+* 4e80022 Supprimer command.txt
+* 147430b Supprimer go.mod
+* 1c7fab9 Supprimer go.sum
+* 9640cf3 Supprimer test.go
+* d9e6a4b Supprimer licence
+* db16ae5 Supprimer floor.png
+* d50496e Supprimer doc.go
+* 22de586 Supprimer character.png
+* 5154dc8 Supprimer assets.go
+* 6689670 Fonction Update
+* 7196899 Fichier lecture files
+* 2ae25f3 Update fonction lecture fichier
+* 1d43431 le dossier de base
+* c76c58d les commandes a utiliser pour git
+* 85a4780 les commandes a utiliser pour git
+* e97d584 les commandes a utiliser pour git
+* 8ce43b5 message a envoyer
+* ab36f00 Initial commit
+PS C:\Users\Livio RAYNARD\Documents\IUT_Nantes\BUT1_INFO\R101-Initiation_developpement\SAE\eq_03_10\cmd> git log 
+commit c362764330ac636379a3ad0603f13eb125243631 (HEAD -> main, origin/main, origin/feature/modifications, origin/HEAD, feature/modifications)
+Author: E244274Q <livio.raynard@etu-nantes.fr>
+Date:   Fri Jan 17 17:01:59 2025 +0100
+
+    Correction fonctions partie 5 (Reprise début du projet)
+
+commit 3ec9ad18a9affb09eb27a5239eae82909b75a390
+Author: E244274Q <livio.raynard@etu-nantes.fr>
+Date:   Fri Jan 17 16:59:58 2025 +0100
+
+    correction fonctions début projet
+
+commit 022043b8b3624063149c875a3eda5671edf2f49f (old-branch)
+Author: E244274Q <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 23:49:04 2024 +0100
+
+    dossier_base
+
+commit 1bd65b366cafba6b1d5773f6a1f198f5e77d70d5
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 22:39:35 2024 +0000
+
+    Initial commit
+
+commit cfb9157eddca16b31c26c72de14886a35ca9b42e
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 22:36:22 2024 +0000
+
+    Update file README.md
+
+commit 425bf0b119fa8ec4d34dbd51677b19905a9b211e
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 22:35:46 2024 +0000
+
+    Update file README.md
+
+commit 04ced60b739cd044c9b5dd74b0d8390fc473956d
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 22:32:29 2024 +0000
+
+    Initial commit
+
+commit bd0a27c3467dc21328f78f507d26445aa92044ed
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:55:52 2024 +0000
+
+    Supprimer LICENSE
+
+commit c3e30f8cd21844a233e466af4c985343bf4b45e5
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:55:40 2024 +0000
+
+    Supprimer README.md
+
+commit 6c6696addbbade834577e5b5cfd677b28d0ee3f5
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:54:14 2024 +0000
+
+    Supprimer go.mod
+
+commit 990bb319a7ce84912065f3386a8258d19bfbfb02
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:49:19 2024 +0000
+
+    un seul module
+
+commit af66cdaadb535f0bef3ccf688d1d5092e10657b5
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:48:53 2024 +0000
+
+    Update licencse
+
+commit 429df863c8da513c938f04e52cb1ab65d5ea81ab
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:48:26 2024 +0000
+
+    Initial commit
+
+commit e5c4d3b400263e999ac784b97b8ad11f46d852bd
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:47:47 2024 +0000
+
+    Supprimer go.sum
+
+commit f4de34b5e176043443d6035d5a711d29abac8cb9
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:47:43 2024 +0000
+
+    Supprimer go.mod
+
+commit 0c3c829e1e7610cf14ac34b38a006839f13a7172
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:47:39 2024 +0000
+
+    Supprimer README.md
+
+commit 84ea31e1a740838df40e30b45f78015093689734
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:47:35 2024 +0000
+
+    Supprimer LICENSE
+
+commit 2b9dcf679d41f7e855af561111112fedea3ce336
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:47:30 2024 +0000
+
+    Supprimer .gitignore
+
+commit d6430efb15a8d7e9e46a6dedee2c98cd704bdf1f
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:44:37 2024 +0000
+
+    Téléverser un nouveau fichier
+
+commit a574e4374cac6c06473cb00c556920e7d76875de
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:44:27 2024 +0000
+
+    Téléverser un nouveau fichier
+
+commit b0dc1c2d9ef6bbfae9bbdd23f3db264d9414fdb2
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:44:15 2024 +0000
+
+    Téléverser un nouveau fichier
+
+commit 0406dd136ae1daab89add5afecb305a0f774ba9c
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:43:55 2024 +0000
+
+    Téléverser un nouveau fichier
+
+commit ef4ef5785bf98d78bb63ee03fe4bd93af6f12c2b
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:43:30 2024 +0000
+
+    Téléverser un nouveau fichier
+
+commit 3d7738c7fe95fb763eadfed6f97321ff37a002d1
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 14:33:02 2024 +0000
+
+    Update 45 files
+
+    - /assets/assets.go
+    - /assets/character.png
+    - /assets/doc.go
+    - /assets/floor.png
+    - /assets/licence
+    - /camera/camera.go
+    - /camera/doc.go
+    - /camera/init.go
+    - /camera/update.go
+    - /character/character.go
+    - /character/doc.go
+    - /character/draw.go
+    - /character/init.go
+    - /character/update.go
+    - /cmd/config.json
+    - /cmd/doc.go
+    - /cmd/main.go
+    - /configuration/configuration.go
+    - /configuration/doc.go
+    - /floor/blocking.go
+    - /floor/doc.go
+    - /floor/draw.go
+    - /floor/floor.go
+    - /floor/init.go
+    - /floor/update.go
+    - /floor-files/beaupasbeau
+    - /floor-files/exemple
+    - /floor-files/validation
+    - /game/doc.go
+    - /game/draw.go
+    - /game/game.go
+    - /game/init.go
+    - /game/layout.go
+    - /game/update.go
+    - /quadtree/doc.go
+    - /quadtree/get.go
+    - /quadtree/get_test.go
+    - /quadtree/make.go
+    - /quadtree/make_test.go
+    - /quadtree/quadtree.go
+    - /README.md
+    - /LICENSE
+    - /go.sum
+    - /go.mod
+    - /.gitignore
+
+commit 80055797c6b7ca363ade5e78ce25c405c76cc372
+Author: E244274Q <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 15:31:07 2024 +0100
+
+    floor
+
+commit 5a0e056c35466bfcfa4eb8f3e75be0b5e915ed0d
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:38:44 2024 +0000
+
+    Téléverser un nouveau fichier
+
+commit 1bb19c527f944679ae83d634a85e535f32e8f90d
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:38:26 2024 +0000
+
+    Téléverser un nouveau fichier
+
+commit c53fc0e6016d43f04c749659c7a1082cd0c830fd
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:38:13 2024 +0000
+
+    Téléverser un nouveau fichier
+
+commit b87836050c264e90d3f6fcb00737aead38a08ae1
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:37:48 2024 +0000
+
+    Téléverser un nouveau fichier
+
+commit c91554534e586a45c9bf47a72cb123ee996f896c
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:36:39 2024 +0000
+
+    Update file .gitignore
+
+commit 11d54a175f59dda065539ef3232d7cea31bf2013
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:34:59 2024 +0000
+
+    Update 31 files
+
+    - /camera/camera.go
+    - /camera/doc.go
+    - /camera/init.go
+    - /camera/update.go
+    - /character/character.go
+    - /character/doc.go
+    - /character/draw.go
+    - /character/init.go
+    - /character/update.go
+    - /cmd/config.json
+    - /cmd/doc.go
+    - /cmd/main.go
+    - /configuration/configuration.go
+    - /configuration/doc.go
+    - /floor/blocking.go
+    - /floor/doc.go
+    - /floor/draw.go
+    - /floor/floor.go
+    - /floor/init.go
+    - /floor/readFloorFromFile.go
+    - /floor/update.go
+    - /floor/updateFromFileFloor.go
+    - /floor-files/beaupasbeau
+    - /floor-files/exemple
+    - /floor-files/validation
+    - /game/doc.go
+    - /game/draw.go
+    - /game/game.go
+    - /game/init.go
+    - /game/layout.go
+    - /game/update.go
+
+commit 93d70f85c43159f818542f54bc17755329778b80
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:34:49 2024 +0000
+
+    Update 6 files
+
+    - /quadtree/quadtree.go
+    - /quadtree/make.go
+    - /quadtree/make_test.go
+    - /quadtree/get.go
+    - /quadtree/get_test.go
+    - /quadtree/doc.go
+
+commit b2d739a261f49368fb69102271dfe6c56bb801fd
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:34:04 2024 +0000
+
+    Supprimer .gitignore
+
+commit 31a64e2aca41c145132c7ae667bb7e8cf8076f00
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:33:56 2024 +0000
+
+    Supprimer LICENSE
+
+commit c395876daa0d0144de4648b665106a1981ed9b1a
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:33:50 2024 +0000
+
+    Supprimer README.md
+
+commit 4e80022261bf8b78cbc2e990479f9b9fabd7f1a3
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:33:45 2024 +0000
+
+    Supprimer command.txt
+
+commit 147430b63dddac2aefb9788cc52f1b52b5877c75
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:33:40 2024 +0000
+
+    Supprimer go.mod
+
+commit 1c7fab94d689cb54aecfef77e1c9d9feea06a06b
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:33:33 2024 +0000
+
+    Supprimer go.sum
+
+commit 9640cf3eac675707601f885a847da9ed54bd5547
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:33:27 2024 +0000
+
+    Supprimer test.go
+
+commit d9e6a4bd67f383252a5ec4148c056aa323b93219
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:33:18 2024 +0000
+
+    Supprimer licence
+
+commit db16ae5da3c2ada679ea46ce26a7a7b1a2fff4a9
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:33:13 2024 +0000
+
+    Supprimer floor.png
+
+commit d50496ecbdb43dcf7ff338480d77139a781ea244
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:33:06 2024 +0000
+
+    Supprimer doc.go
+
+commit 22de5862c811e6e90fb372aa90ac45c38ef4bfa9
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:32:59 2024 +0000
+
+    Supprimer character.png
+
+commit 5154dc8cf10f61b581a3ab3f86631f3d59beb8f9
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Fri Nov 29 09:32:53 2024 +0000
+
+    Supprimer assets.go
+
+commit 66896708474d53267ba9534c1c394900d40ef7df
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Wed Nov 13 08:09:00 2024 +0000
+
+    Fonction Update
+
+commit 71968999e734147e3ce54024e3cc5ab68baacd50
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Wed Nov 13 08:08:23 2024 +0000
+
+    Fichier lecture files
+
+commit 2ae25f34b352209393fe673fe86d96578a2a97ee
+Author: Livio RAYNARD <livio.raynard@etu.univ-nantes.fr>
+Date:   Wed Nov 13 08:07:17 2024 +0000
+
+    Update fonction lecture fichier
+
+commit 1d43431267ceea9967565f8f6a65522325b62d7e
+Author: Timothée BERNON <E247517Q@u-inf-j-e114-28.ad.iut-nantes.univ-nantes.prive>
+Date:   Tue Nov 12 17:39:32 2024 +0100
+
+    le dossier de base
+
+commit c76c58d8c712e3c095fe60a72ef74f5c258da540
+Author: Timothée BERNON <E247517Q@u-inf-j-e114-28.ad.iut-nantes.univ-nantes.prive>
+Date:   Tue Nov 12 17:36:07 2024 +0100
+
+    les commandes a utiliser pour git
+
+commit 85a4780d0cb889fe8555e331052efcd094a3b8bb
+Author: Timothée BERNON <E247517Q@u-inf-j-e114-28.ad.iut-nantes.univ-nantes.prive>
+Date:   Tue Nov 12 17:29:09 2024 +0100
+
+    les commandes a utiliser pour git
+
+commit e97d58466e7b67083058e72a899e4ddeba085cde
+Author: Timothée BERNON <E247517Q@u-inf-j-e114-28.ad.iut-nantes.univ-nantes.prive>
+Date:   Tue Nov 12 17:23:55 2024 +0100
+
+    les commandes a utiliser pour git
+
+commit 8ce43b541268ff529ddad8e5e329ac8cdf4b4bb0
+Author: Timothée BERNON <E247517Q@u-inf-j-e114-28.ad.iut-nantes.univ-nantes.prive>
+Date:   Tue Nov 12 17:17:27 2024 +0100
+
+    message a envoyer
+
+commit ab36f0086f99a81da1c94bedd0c3afdf1510116a
+Author: Jean-Francois REMM <jean-francois.remm@univ-nantes.fr>
+Date:   Tue Nov 12 13:39:22 2024 +0000
+
+    Initial commit
